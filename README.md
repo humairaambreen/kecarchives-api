@@ -4,7 +4,7 @@ REST API for [KEC Archives](https://kecarchives.com), the official academic plat
 
 **Live API:** https://api.kecarchives.com  
 **Frontend repo:** https://github.com/humairaambreen/kecarchives-web  
-**Built by:** Humaira Ambreen
+**Built by:** [Humaira Ambreen](https://humairaambreen.pages.dev/) · [the story behind it](https://humairaambreen.pages.dev/projects/kec-archives/)
 
 ---
 
